@@ -1,0 +1,7 @@
+OS_AUTH_URL="https://keystone.api.dfw3.rackspacecloud.com/v3"
+OS_REGION_NAME="DFW3"
+OS_USERNAME=""
+OS_PASSWORD=""
+OS_PROJECT_NAME=""
+OS_USER_DOMAIN_NAME="rackspace_cloud_domain"
+OS_PROJECT_DOMAIN_NAME="rackspace_cloud_domain"
